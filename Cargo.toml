@@ -1,0 +1,13 @@
+[package]
+name = "brpc"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+resolver = "2"
+members = ["crates/brpc_proc_macros", "crates/testing"]
+
+[dependencies]
+bincode = { version = "2.0.1", features = ["serde"] }
+brpc_proc_macros = { path = "./crates/brpc_proc_macros" }
+

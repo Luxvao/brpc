@@ -1,0 +1,9 @@
+[package]
+name = "testing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+bincode = "2.0.1"
+brpc = { path = "../.." }
+ctor = "0.6.0"
